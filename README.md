@@ -244,23 +244,3 @@ gradle run --info
 ```
 
 ---
-
-## 🎓 Aprendizajes Clave
-
-✅ **Singleton** → Control de instancia única  
-✅ **Strategy** → Intercambiar algoritmos  
-✅ **Adapter** → Integración con código legacy  
-✅ **Abstract Factory** → Familias de objetos cohesivas  
-✅ **Factory Method** → Creación polimórfica
-
----
-
-## 👨‍💼 Autor
-
-Pillco - Patrones de Diseño de Software
-
----
-
-## 📄 Licencia
-
-Este proyecto es de fines educativos.

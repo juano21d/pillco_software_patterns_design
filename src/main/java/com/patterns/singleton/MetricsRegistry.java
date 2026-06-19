@@ -8,7 +8,7 @@ import java.util.Map;
  * Único punto de verdad para contadores y tiempos de toda la aplicación
  */
 public class MetricsRegistry {
-    private static MetricsRegistry instance;
+    private static volatile MetricsRegistry instance;
     private static final Object lock = new Object();
     
     private final Map<String, Long> counters = new HashMap<>();

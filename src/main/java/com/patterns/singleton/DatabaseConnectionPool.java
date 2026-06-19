@@ -5,7 +5,7 @@ package com.patterns.singleton;
  * Garantiza una única instancia del pool de conexiones compartido
  */
 public class DatabaseConnectionPool {
-    private static DatabaseConnectionPool instance;
+    private static volatile DatabaseConnectionPool instance;
     private static final Object lock = new Object();
     
     private final int poolSize;
